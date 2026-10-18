@@ -398,6 +398,10 @@ a:hover {
   border-radius: 8px;
   overflow: hidden;
 }
+.project-huddleai .project-visual {
+  background: #242e42;
+  border-color: #3a4b68;
+}
 .project-kwc .project-visual {
   background: #34312b;
   border-color: #474239;

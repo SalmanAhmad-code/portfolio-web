@@ -15,6 +15,29 @@ export interface SelectedProject {
 
 export const selectedWork: SelectedProject[] = [
   {
+    id: "huddleai",
+    name: "HuddleAI",
+    category: "REALTIME COLLABORATION",
+    headline: "Meet, collaborate, and leave with a plan.",
+    description: "A collaboration platform combining WebRTC video calls, screen sharing, live chat, and AI-generated meeting notes with actionable tasks.",
+    image: "/images/huddleai.webp",
+    imageAlt: "HuddleAI landing page introducing video calls, team chat, and AI meeting notes",
+    stack: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Socket.io",
+      "WebRTC",
+      "Supabase",
+      "Python",
+      "Groq API"
+    ],
+    url: "https://huddleai-src-plum.vercel.app/",
+    context: "Built to keep team conversations, meeting notes, and follow-up tasks in one place. AI processing in the live demo depends on a locally running worker.",
+    implementation: "Built a React frontend, Node.js signaling server, and Python AI worker. Integrated Supabase authentication, realtime data, and recording storage, plus Whisper transcription and LLM-generated action items.",
+    focus: "Mixing local and remote audio in the browser, coordinating WebRTC negotiation, and persisting editable tasks with participant-based access controls and Slack/Discord webhook sync."
+  },
+  {
     id: "comsatshub",
     name: "ComsatsHub",
     category: "STUDENT PLATFORM",
