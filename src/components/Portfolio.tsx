@@ -198,7 +198,7 @@ export const SelectedWork: React.FC = () => (
         </h2>
       </div>
       <p>
-        A selection of web platforms, fellowship projects, and AI applications. Explore
+        A selection of web platforms, client and fellowship projects, and AI applications. Explore
         the product and the engineering behind it.
       </p>
     </div>
