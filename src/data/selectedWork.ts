@@ -58,7 +58,7 @@ export const selectedWork: SelectedProject[] = [
   {
     id: "kwc",
     name: "KWC Construction",
-    category: "HEADSTARTER FINAL PROJECT",
+    category: "CLIENT PROJECT · HEADSTARTER FINAL",
     headline: "A digital home for a construction business.",
     description:
       "A company website presenting construction projects, with an AI-powered quotation feature using Gemini.",
@@ -67,7 +67,7 @@ export const selectedWork: SelectedProject[] = [
     stack: ["Next.js", "Tailwind CSS", "Gemini API"],
     url: "https://kwcconstruction.net",
     context:
-      "My final project for the Headstarter AI fellowship: a website for a construction company to introduce its work and services.",
+      "My final project for the Headstarter AI fellowship, built for a real construction-business client: a website to introduce their work and services.",
     implementation:
       "Built the website interface and integrated Gemini into the quotation experience.",
     focus:
