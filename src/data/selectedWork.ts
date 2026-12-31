@@ -33,7 +33,7 @@ export const selectedWork: SelectedProject[] = [
       "Groq API"
     ],
     url: "https://huddleai-src-plum.vercel.app/",
-    context: "Built to keep team conversations, meeting notes, and follow-up tasks in one place. AI processing in the live demo depends on a locally running worker.",
+    context: "A personal project built to keep team conversations, meeting notes, and follow-up tasks in one place. AI processing in the live demo depends on a locally running worker.",
     implementation: "Built a React frontend, Node.js signaling server, and Python AI worker. Integrated Supabase authentication, realtime data, and recording storage, plus Whisper transcription and LLM-generated action items.",
     focus: "Mixing local and remote audio in the browser, coordinating WebRTC negotiation, and persisting editable tasks with participant-based access controls and Slack/Discord webhook sync."
   },
@@ -58,7 +58,7 @@ export const selectedWork: SelectedProject[] = [
   {
     id: "kwc",
     name: "KWC Construction",
-    category: "BUSINESS WEBSITE",
+    category: "HEADSTARTER FINAL PROJECT",
     headline: "A digital home for a construction business.",
     description:
       "A company website presenting construction projects, with an AI-powered quotation feature using Gemini.",
@@ -67,7 +67,7 @@ export const selectedWork: SelectedProject[] = [
     stack: ["Next.js", "Tailwind CSS", "Gemini API"],
     url: "https://kwcconstruction.net",
     context:
-      "A website built for a construction company to introduce its work and services.",
+      "My final project for the Headstarter AI fellowship: a website for a construction company to introduce its work and services.",
     implementation:
       "Built the website interface and integrated Gemini into the quotation experience.",
     focus:
@@ -76,7 +76,7 @@ export const selectedWork: SelectedProject[] = [
   {
     id: "gameflip",
     name: "GameFlip",
-    category: "AI APPLICATION",
+    category: "HEADSTARTER FELLOWSHIP PROJECT",
     headline: "Turn gaming knowledge into flashcards.",
     description:
       "An AI flashcard application combining generation, user accounts, subscriptions, and a leaderboard.",
@@ -85,7 +85,7 @@ export const selectedWork: SelectedProject[] = [
     stack: ["Next.js", "OpenAI API", "Clerk", "Firebase", "Stripe"],
     url: "https://game-flip.vercel.app/",
     context:
-      "A project exploring AI-generated learning material for gaming topics.",
+      "Built during the Headstarter AI fellowship, exploring AI-generated learning material for gaming topics.",
     implementation:
       "Worked on the application interface and integrations for AI generation, authentication, and subscriptions.",
     focus: "Bringing multiple services together in a coherent user experience.",
