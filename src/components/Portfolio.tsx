@@ -198,7 +198,7 @@ export const SelectedWork: React.FC = () => (
         </h2>
       </div>
       <p>
-        A selection of web platforms, client work, and AI applications. Explore
+        A selection of web platforms, fellowship projects, and AI applications. Explore
         the product and the engineering behind it.
       </p>
     </div>
@@ -382,7 +382,7 @@ export const AboutExperience: React.FC = () => (
       </p>
       <div className="experience-list">
         <div>
-          <span>2024 — PRESENT</span>
+          <span>2023 — PRESENT</span>
           <strong>Freelance Web Developer</strong>
           <p>Web development and application integrations.</p>
         </div>
