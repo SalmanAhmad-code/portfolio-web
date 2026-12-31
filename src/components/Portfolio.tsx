@@ -147,7 +147,7 @@ export const PortfolioHero: React.FC = () => {
               <i />
               <i />
             </div>
-            <span>comsatshub.vercel.app</span>
+            <span>comsatshub.me</span>
             <ArrowUpRight size={15} aria-hidden="true" />
           </div>
           <div className="hero-preview-image">

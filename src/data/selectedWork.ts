@@ -45,11 +45,11 @@ export const selectedWork: SelectedProject[] = [
     description:
       "A community portal bringing COMSATS student resources and information together in one responsive web application.",
     image: "/images/comsatshub.webp",
-    imageAlt: "ComsatsHub student portal interface",
+    imageAlt: "ComsatsHub interface",
     stack: ["React", "TypeScript", "Supabase", "Tailwind CSS"],
-    url: "https://comsatshub.vercel.app/",
+    url: "https://comsatshub.me",
     context:
-      "Built for the COMSATS student community, with a central place to explore campus resources.",
+      "Built for the COMSATS student community, with a central place to explore campus resources. 316 student profiles as of 28 December 2026.",
     implementation:
       "Developed the web interface and integrated Supabase for authentication and application data.",
     focus:
@@ -58,7 +58,7 @@ export const selectedWork: SelectedProject[] = [
   {
     id: "kwc",
     name: "KWC Construction",
-    category: "CLIENT WEBSITE",
+    category: "BUSINESS WEBSITE",
     headline: "A digital home for a construction business.",
     description:
       "A company website presenting construction projects, with an AI-powered quotation feature using Gemini.",
